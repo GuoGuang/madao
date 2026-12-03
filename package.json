@@ -22,7 +22,7 @@
   },
   "private": false,
   "resolutions": {
-    "terser": "5.10.0"
+    "terser": "5.51.3"
   },
   "scripts": {
     "dev": "cross-env NODE_ENV=development nodemon server.js --watch server.js",
@@ -61,7 +61,7 @@
     "socket.io": "^2.1.1",
     "socket.io-client": "^2.1.1",
     "swiper": "^5.4.5",
-    "terser": "5.10.0",
+    "terser": "5.51.3",
     "vue-aliplayer": "^1.0.0",
     "vue-script2": "^2.1.0",
     "vue-video-player": "^5.0.2",
